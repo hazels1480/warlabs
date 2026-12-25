@@ -1,4 +1,13 @@
 # Wemod - Windows 10 & 11
+
+<div align="center">
+  <img src="b23b1f3c-8f22-4e89-9432-43af6e54b30c.png"
+       width="100%"
+       alt="WeMod Game Trainer">
+</div> 
+
+<p align="center"><a href="#-how-to-install"><img src="https://img.shields.io/badge/STATUS-WORKING_December_2026-brightgreen?style=for-the-badge"></a> <a href="#-cheats"><img src="https://img.shields.io/badge/VANGUARD-Bypassed-red?style=for-the-badge"></a>
+  
 <p align="center">
   <a href="https://www.mediafire.com/file/cqehjey0d43aw00/Wemod.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
