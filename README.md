@@ -85,7 +85,7 @@ For games that are frequently updated, such as online multiplayer titles, users 
 ---
 <div align="center">
 
-<img src="assets/81cd48a5-f176-4dcb-86d5-49206aee0432.png"
+<img src="81cd48a5-f176-4dcb-86d5-49206aee0432.png"
      width="100%"
      alt="WeMod Game Trainer Interface">
 
