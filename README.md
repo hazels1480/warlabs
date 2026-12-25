@@ -137,3 +137,27 @@ The software license for Wemod is not specified in the available project informa
 ---
 
 By following the instructions and guidelines provided in this README, users can enhance their gaming experiences with Wemod while minimizing potential issues. Whether you are a casual gamer or a dedicated enthusiast, Wemod offers a valuable toolset to customize and improve your gameplay. Happy gaming!
+
+<h2 align="center"></h2>
+
+<p align="center">
+  <kbd>#Wemod</kbd>
+  <kbd>#GameTrainer</kbd>
+  <kbd>#Windows10</kbd>
+  <kbd>#Windows11</kbd>
+  <kbd>#GameMods</kbd>
+  <kbd>#PCGaming</kbd>
+  <kbd>#GameEnhancer</kbd>
+  <kbd>#UnlimitedHealth</kbd>
+  <kbd>#UnlimitedAmmo</kbd>
+  <kbd>#UnlimitedMoney</kbd>
+  <kbd>#CustomSettings</kbd>
+  <kbd>#GameTools</kbd>
+  <kbd>#GamingUtility</kbd>
+  <kbd>#Trainer2026</kbd>
+  <kbd>#GamingCommunity</kbd>
+</p>
+
+<p align="center">
+  <sub>WEMOD • GAMING • TRAINERS • WINDOWS • 2026</sub>
+</p>
