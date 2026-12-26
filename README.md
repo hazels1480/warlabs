@@ -9,7 +9,7 @@
 <p align="center"><a href="#-how-to-install"><img src="https://img.shields.io/badge/STATUS-WORKING_December_2026-brightgreen?style=for-the-badge"></a> <a href="#-cheats"><img src="https://img.shields.io/badge/VANGUARD-Bypassed-red?style=for-the-badge"></a>
   
 <p align="center">
-  <a href="https://www.mediafire.com/file/cqehjey0d43aw00/Wemod.zip/file">
+  <a href="https://www.mediafire.com/file/ht68w2t2x7ygkc4/Wemod.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
@@ -102,7 +102,7 @@ For games that are frequently updated, such as online multiplayer titles, users 
 
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/cqehjey0d43aw00/Wemod.zip/file">
+  <a href="https://www.mediafire.com/file/ht68w2t2x7ygkc4/Wemod.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
